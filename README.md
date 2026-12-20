@@ -76,6 +76,7 @@ Standardized market feeds, global generation inventories, and satellite-derived 
 - [gridstatus](https://github.com/gridstatus/gridstatus) — Python library providing a unified API for querying real-time and historical electricity grid data across major US ISOs.
 - [Global Energy Monitor](https://globalenergymonitor.org/) — Open databases tracking solar, wind, hydropower, and energy infrastructure projects worldwide.
 - [NREL National Solar Radiation Database (NSRDB)](https://nsrdb.nrel.gov/) — Serially complete collection of meteorological and solar irradiance fields across the globe.
+- [Open Energy Data](https://open-energy-data.com/) — Free website with European electricity market data from ENTSO-E and TSOs: day-ahead prices for about 50 bidding zones, generation, renewable shares, cross-border flows and balancing prices, with Excel download.
 
 ## Related Awesome Lists
 
