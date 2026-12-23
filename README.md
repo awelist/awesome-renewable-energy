@@ -51,6 +51,9 @@ Physics-based battery cell simulators, degradation predictors, and management sy
 - [PyBaMM](https://github.com/pybamm-team/PyBaMM) — Fast and flexible physics-based battery simulation framework in Python for modeling lithium-ion degradation and thermal behavior.
 - [foxBMS](https://github.com/foxBMS/foxbms-2) — Free, open, and flexible development environment designed for hardware-independent battery management systems (BMS).
 - [impedance.py](https://github.com/impedancefizz/impedance.py) — Python package for fitting and analyzing electrochemical impedance spectroscopy (EIS) data from batteries and fuel cells.
+- 
+- [power-electronics-calculators](https://github.com/mosser200/power-electronics-calculators) — Open-source Python package with 21 MIT-licensed engineering calculators for BESS sizing and aging, BMS balancing/shunt/IMD, Bernardi battery heat generation, PV strings, MPPT, and power conversion.
+
 - [simses](https://github.com/tum-ens/simses) — Open-source tool for techno-economic simulation of stationary energy storage systems within distribution grids.
 
 ## Energy System Modeling & Grid Integration
