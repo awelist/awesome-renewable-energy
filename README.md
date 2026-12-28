@@ -48,6 +48,7 @@ Wind resource assessment packages, turbine aerodynamics solvers, and ocean/hydro
 
 Physics-based battery cell simulators, degradation predictors, and management system firmware.
 
+- [Energy Simulator Engine](https://github.com/michaelversluis/energysimulator-engine) — Zero-dependency JavaScript simulation engine for residential solar PV and stationary home battery systems in 15-minute intervals.
 - [PyBaMM](https://github.com/pybamm-team/PyBaMM) — Fast and flexible physics-based battery simulation framework in Python for modeling lithium-ion degradation and thermal behavior.
 - [foxBMS](https://github.com/foxBMS/foxbms-2) — Free, open, and flexible development environment designed for hardware-independent battery management systems (BMS).
 - [impedance.py](https://github.com/impedancefizz/impedance.py) — Python package for fitting and analyzing electrochemical impedance spectroscopy (EIS) data from batteries and fuel cells.
