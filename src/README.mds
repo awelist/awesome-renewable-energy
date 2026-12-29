@@ -6,12 +6,11 @@ doc "Awesome Renewable Energy" {
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
-    custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
+    custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists"),
+    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ")
   ]
   toc = auto
 
-  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-  |
   | > A curated list of resources for renewable energy, solar PV modeling, wind resource assessment, energy storage frameworks, grid integration tools, and open energy datasets.
   |
   | Renewable energy technology encompasses generation modeling, resource forecasting, microgrid management, and clean energy storage analytics. By utilizing open-source Python libraries, grid simulation frameworks, and standardized weather feeds, developers and energy analysts can simulate photovoltaic yield, optimize wind farm layouts, track battery degradation, and analyze grid integration dynamics. This list is intended for renewable energy engineers, energy system modelers, sustainability researchers, and smart grid developers.
@@ -84,6 +83,6 @@ doc "Awesome Renewable Energy" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
   }
 }
